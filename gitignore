@@ -1,0 +1,10 @@
+# The log the app writes, and any set aside by a newer build
+jacktest*.csv
+
+# The manufacturer table shared with flipper-netscan, built locally
+netscan.oui.txt
+oui.csv
+
+# Python
+__pycache__/
+*.pyc
